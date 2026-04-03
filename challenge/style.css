@@ -1,0 +1,83 @@
+body {
+  background-color: #fdf5e6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  background-color: #ff6347;
+  color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 800px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  font-style: italic;
+  margin-top: 10px;
+}
+
+#image-section img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+section {
+  background-color: white;
+  margin: 20px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 800px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  color: #ff6347;
+  border-bottom: 2px solid #ff6347;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 30px;
+}
+
+ol {
+  padding-left: 30px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+#nutrition {
+  background-color: #e8f5e9;
+  font-weight: bold;
+  border: none;
+  border-left: 5px solid #4caf50;
+}
+
+#nutrition p {
+  margin: 5px 0;
+}
